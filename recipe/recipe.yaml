@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: edgartools
-  version: "6.9.0"
+  version: "6.9.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/edgartools-${{ version }}.tar.gz
-  sha256: 39de156082c4f6474cf5bb992bd77c52a54a25ae44f364d36ac980b10f02ee6d
+  sha256: 9f44848057e63b39e37d9793e94d60c7a4432cc70a4b5b693f66b92cf6765cdc
 
 build:
   number: 0
